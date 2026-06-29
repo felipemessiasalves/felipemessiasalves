@@ -11,14 +11,12 @@ This is the space where I spend most of my time, where imagination and creativit
 
 ### Connect with me:
 
-<a href="https://linkedin.com/in/felipemessiasalves" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+<a href="https://linkedin.com/in/felipe-messias-233136368" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/felipemessiasalves" target="_blank">
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" />
+<a href="https://instagram.com/messiassdev" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-
----
 
 ### Languages and Tools:
 
