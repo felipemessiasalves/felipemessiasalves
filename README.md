@@ -26,5 +26,4 @@ This is the space where I spend most of my time, where imagination and creativit
 
 ### GitHub Stats:
 
-[![Felipe Stats](https://github-readme-stats.vercel.app/api?username=felipemessiasalves)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=felipemessiasalves)](https://github.com/anuraghazra/github-readme-stats)
+![Felipe Stats](https://github-readme-streak-stats.herokuapp.com/?user=felipemessiasalves)
